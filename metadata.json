@@ -1,0 +1,8 @@
+{
+  "name": "e-werifi - Legal Metrology Verification System",
+  "description": "Comprehensive digital verification, certification, and inspection portal for weighing and measuring instruments under the Legal Metrology Act.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
